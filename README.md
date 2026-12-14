@@ -1,5 +1,7 @@
 # Recommenditos: used-car prices as an ML system in production
 
+![Python 3.12](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white) ![Serving: FastAPI](https://img.shields.io/badge/serving-FastAPI-009688?logo=fastapi&logoColor=white) ![Model: LightGBM](https://img.shields.io/badge/model-LightGBM-2E7D32) ![Tracking: DVC and MLflow](https://img.shields.io/badge/tracking-DVC%20%2B%20MLflow-13ADC7?logo=dvc&logoColor=white) ![Monitoring: Prometheus and Grafana](https://img.shields.io/badge/monitoring-Prometheus%20%2B%20Grafana-E6522C?logo=prometheus&logoColor=white) ![Deploy: Docker Compose](https://img.shields.io/badge/deploy-Docker%20Compose-2496ED?logo=docker&logoColor=white) ![Tests: 1887 pytest](https://img.shields.io/badge/tests-1887%20pytest-0A9EDC?logo=pytest&logoColor=white) ![License: MIT](https://img.shields.io/badge/license-MIT-F5C518)
+
 An end-to-end MLOps project: a LightGBM model that estimates the asking price of a used car, served as a REST API with a web page, and released, monitored, and retrained through a versioned and tested pipeline.
 
 ![The web page values a BMW 320 with a price range, the factors behind the estimate, and similar listings; then the Swagger UI of the versioned API and the Grafana service-health dashboard](docs/media/demo.gif)
