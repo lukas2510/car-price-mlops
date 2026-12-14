@@ -2,9 +2,9 @@
 
 An end-to-end MLOps project: a LightGBM model that estimates the asking price of a used car, served as a REST API with a web page, and released, monitored, and retrained through a versioned and tested pipeline.
 
-![The web page values a BMW 320 with a price range, the factors behind the estimate, and similar listings; then the Swagger UI of the versioned API](docs/media/demo.gif)
+![The web page values a BMW 320 with a price range, the factors behind the estimate, and similar listings; then the Swagger UI of the versioned API and the Grafana service-health dashboard](docs/media/demo.gif)
 
-*The web page and the API documentation on a local Docker Compose stack, recorded on 12 December 2026.*
+*The web page and the API documentation served by the API container on a laptop, recorded on 14 December 2026; the Grafana dashboard is from a load test on the course VM.*
 
 ## What it does
 
