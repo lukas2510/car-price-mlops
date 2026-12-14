@@ -789,7 +789,8 @@ On 2026-12-11 the database added CVE-2026-116591, a crash of the zstd decoder in
 Its one kind of exception, DL3008 for a Debian package installed or upgraded without a pinned version (`libgomp1` in the `Dockerfile`, the upgrade of `libzstd1` and `zlib1g` in the `Dockerfile` and `monitoring/Dockerfile`, the TeX Live image's tools in `reports/latex/Dockerfile`), carries its reason beside each: Debian removes a package version from its archive with every security update, so a pinned version would break the build instead of patching it.
 
 **Dependabot.**
-`.github/dependabot.yml` proposes updates every Monday for the GitHub Actions, the images of the `Dockerfile`, of `deploy/compose.yaml` and of the report's TeX Live image (`reports/latex/Dockerfile`), and `uv.lock`, one grouped pull request per ecosystem, with titles such as `chore(deps): bump the docker group with 2 updates`.
+In the original team repository, `.github/dependabot.yml` proposes updates every Monday for the GitHub Actions, the images of the `Dockerfile`, of `deploy/compose.yaml` and of the report's TeX Live image (`reports/latex/Dockerfile`), and `uv.lock`, one grouped pull request per ecosystem, with titles such as `chore(deps): bump the docker group with 2 updates`.
+This copy leaves the file out, so it opens no pull requests.
 Every image is pinned by tag and digest (`python:3.12-slim-trixie@sha256:...`), so a rebuild starts from the bytes the last scan saw, and Dependabot moves both; a base image rebuilt under the same tag with Debian's security fixes is a new digest and so a pull request too, whose integration job scans the new image.
 Python's minor version and nginx's stable branch are not moved: those are changes of their own.
 In `/monitoring`, major updates of numpy, pandas, and pyarrow are not proposed either, as Alibi Detect 0.13 needs numpy 1 and pandas 2.

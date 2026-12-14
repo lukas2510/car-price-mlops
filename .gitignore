@@ -22,7 +22,7 @@ mlruns/
 /logs/
 
 # PDFs and Word files are not tracked (e.g. lab/course material, generated reports).
-# Their Markdown conversions live in references/.
+# Their Markdown conversions are in references/ of the original team repository.
 *.pdf
 *.docx
 # Except the report's figures: the LaTeX build includes them, and neither it nor CI

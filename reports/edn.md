@@ -5,7 +5,7 @@ This is where we record our EDN entries as we make decisions.
 This file stays the only place an entry is written or edited; the LaTeX files are generated from it.
 Run `make edn` in the same pull request as any change to this file and commit what it writes: the required Tests job fails, and blocks the merge, when the LaTeX is behind.
 
-What belongs here and what each field means: [references/Instruction_EDN_MLOps_v2026.md](../references/Instruction_EDN_MLOps_v2026.md).
+What belongs here and what each field means: [references/Instruction_EDN_MLOps_v2026.md](https://github.com/mlops-2627q1-mds-upc/MLOPS_Recommenditos/blob/main/references/Instruction_EDN_MLOps_v2026.md).
 The course asks for a selected set of short entries.
 Record a decision when it meaningfully affects the design, quality, development, deployment, or operation of the ML system and could reasonably have gone differently.
 A bug fix, an implementation detail, the use of a tool the course prescribes, and a choice without a realistic alternative get no entry; they belong in the code, the docs, or the pull request.
@@ -219,7 +219,7 @@ How to add an entry:
   Asked whether that fits the project's scope, it read `references/course-demos.md`, found that the demo pulls with DVC, and revised its recommendation, naming the cost: the MLflow registry leaves the deployment path.
   Lukas confirmed the revised option.
 - **AI interaction evidence:** Claude Code session of 2026-09-22, review of PR #19; Lukas asked: "considering our project scope and the tools we will use is this the best option for us?".
-- **Other evidence:** [Specification](../docs/docs/specification.md) FR-12, [project brief](../docs/docs/project-brief.md) section 5, [course demo notes](../references/course-demos.md), [PR #19](https://github.com/mlops-2627q1-mds-upc/MLOPS_Recommenditos/pull/19).
+- **Other evidence:** [Specification](../docs/docs/specification.md) FR-12, [project brief](../docs/docs/project-brief.md) section 5, [course demo notes](https://github.com/mlops-2627q1-mds-upc/MLOPS_Recommenditos/blob/main/references/course-demos.md), [PR #19](https://github.com/mlops-2627q1-mds-upc/MLOPS_Recommenditos/pull/19).
 - **In LaTeX:** yes
 
 ### EDN-10: The availability target is recovery within 30 seconds
@@ -422,7 +422,7 @@ How to add an entry:
   Asked to look again, it corrected its own framing: the requirements treated the VM as settled, so the issue was a decision nobody had written down.
   Lukas fixed the target and left the performance figures as proposed until the first load test.
 - **AI interaction evidence:** Claude Code session of 2026-09-29, review of PR #19; Lukas replied "yes do that".
-- **Other evidence:** [Specification](../docs/docs/specification.md) section 2 and NFR-04, [course demo notes](../references/course-demos.md), [PR #19](https://github.com/mlops-2627q1-mds-upc/MLOPS_Recommenditos/pull/19).
+- **Other evidence:** [Specification](../docs/docs/specification.md) section 2 and NFR-04, [course demo notes](https://github.com/mlops-2627q1-mds-upc/MLOPS_Recommenditos/blob/main/references/course-demos.md), [PR #19](https://github.com/mlops-2627q1-mds-upc/MLOPS_Recommenditos/pull/19).
 - **In LaTeX:** yes
 
 ### EDN-18: Unseen countries and models are accepted with a warning
@@ -603,7 +603,7 @@ How to add an entry:
   It laid out the options and recommended the demo's layout.
   Lukas chose it.
 - **AI interaction evidence:** Claude Code session of 2026-09-29, sprint 2 planning.
-- **Other evidence:** `dvc.yaml`, [course demo notes](../references/course-demos.md), [issue #32](https://github.com/mlops-2627q1-mds-upc/MLOPS_Recommenditos/issues/32), [PR #45](https://github.com/mlops-2627q1-mds-upc/MLOPS_Recommenditos/pull/45).
+- **Other evidence:** `dvc.yaml`, [course demo notes](https://github.com/mlops-2627q1-mds-upc/MLOPS_Recommenditos/blob/main/references/course-demos.md), [issue #32](https://github.com/mlops-2627q1-mds-upc/MLOPS_Recommenditos/issues/32), [PR #45](https://github.com/mlops-2627q1-mds-upc/MLOPS_Recommenditos/pull/45).
 - **In LaTeX:** yes
 
 ### EDN-30: Pipeline configuration lives in `params.yaml`

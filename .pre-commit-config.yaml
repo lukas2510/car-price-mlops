@@ -16,6 +16,8 @@ repos:
       # so CI's run over every file would check nothing at all.
       - id: check-added-large-files
         args: ["--maxkb=1000", "--enforce-all"]
+        # The README's demo recording is the one large file kept in Git on purpose.
+        exclude: ^docs/media/demo\.gif$
       - id: check-merge-conflict
       - id: mixed-line-ending
 

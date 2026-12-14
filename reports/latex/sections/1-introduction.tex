@@ -79,36 +79,8 @@ Cars older than 20 years averaged 18.13\,\%, so the 17.64\,\% on the committed s
 We kept the model simple and put the effort into the engineering practices described in \cref{sec:methodology}.
 The decisions behind them, and how AI was involved in each, are recorded in our Engineering Decision Notebook (Appendix~\ref{app:edn}), which this report cites by entry ID.
 
-\subsection{Teammates' evaluation}
+\subsection{Team}
 \label{sec:teammates-evaluation}
-\guidance{
-  Default is option~1 (full consensus).
-  If there is no consensus, switch to option~2 below by setting \texttt{\textbackslash consensusfalse} and fill in the CATME ratings (received evaluations in rows, scale 1--5).
-  Peer ratings feed into each member's individual grading factor.
-}
-
-\newif\ifconsensus
-\consensusfalse
-
-\ifconsensus
-  $\boxtimes$~\textbf{\enquote{All team members agree that they had an equal contribution to this delivery and project: completing a fair share of the team's work with acceptable/high quality, keeping commitments, and completing assignments on time, helping teammates who are having difficulty when it is easy or important.}}
-\else
-  There is no consensus on an equal contribution, so each member rated the others on the CATME scale (1--5, 3 is a fair share), and the team agreed on the ratings below (received ratings in rows).
-  \MemberA\ did most of the coordination as Scrum Master, set up the GitHub repository, the DagsHub organisation, and MLflow tracking, implemented almost all of the code including CI and quality assurance, wrote the requirements, the specification, and most of the documentation, and wrote the first draft of this report, so we ask for an individual factor of 1.2 for \MemberA.
-  All others contributed a fair share and keep 1.0.
-
-  \begin{center}
-    \footnotesize
-    \begin{tabular}{@{}lcccccc@{}}
-      \toprule
-      & \MemberA & \MemberB & \MemberC & \MemberD & \MemberE & Average \\
-      \midrule
-      \MemberA & -- & 5 & 5 & 5 & 5 & 5.0 \\
-      \MemberB & 3 & -- & 3 & 3 & 3 & 3.0 \\
-      \MemberC & 3 & 3 & -- & 3 & 3 & 3.0 \\
-      \MemberD & 3 & 3 & 3 & -- & 3 & 3.0 \\
-      \MemberE & 3 & 3 & 3 & 3 & -- & 3.0 \\
-      \bottomrule
-    \end{tabular}
-  \end{center}
-\fi
+The project was built by a team of five.
+\MemberA\ did most of the coordination as Scrum Master, set up the GitHub repository, the DagsHub organisation, and MLflow tracking, implemented almost all of the code including CI and quality assurance, wrote the requirements, the specification, and most of the documentation, and wrote the first draft of this report.
+All other members contributed a fair share.

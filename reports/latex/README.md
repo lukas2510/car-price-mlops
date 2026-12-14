@@ -2,9 +2,9 @@
 
 LaTeX sources for our two course deliverables:
 
-- `report.tex` - the team report, following the course template ([references/mlops_report_template.md](../../references/mlops_report_template.md)).
+- `report.tex` - the team report, following the course template ([references/mlops_report_template.md](https://github.com/mlops-2627q1-mds-upc/MLOPS_Recommenditos/blob/main/references/mlops_report_template.md)).
   One source for both deliveries: the initial report shows Milestones 1-3, the final report adds Milestones 4-6 and the retrospective.
-- `edn.tex` - the Engineering Decision Notebook ([references/Instruction_EDN_MLOps_v2026.md](../../references/Instruction_EDN_MLOps_v2026.md)), one file per entry in `edn/`, transferred from the working copy [reports/edn.md](../edn.md).
+- `edn.tex` - the Engineering Decision Notebook ([references/Instruction_EDN_MLOps_v2026.md](https://github.com/mlops-2627q1-mds-upc/MLOPS_Recommenditos/blob/main/references/Instruction_EDN_MLOps_v2026.md)), one file per entry in `edn/`, transferred from the working copy [reports/edn.md](../edn.md).
 
 Atenea takes one PDF, so `build.sh` builds the EDN first and the report appends its pages, as built, as Appendix A (`pdfpages`). Links inside those pages are not clickable; the standalone EDN PDF keeps them.
 
@@ -21,7 +21,7 @@ Atenea takes one PDF, so `build.sh` builds the EDN first and the report appends 
 
 ## Writing
 
-- Blue **Guidance** boxes say what a section must contain: the course template's prompt, the rubric question and points, what the repo already has, and what the lecturer's feedback means for it ([references/lecturer-feedback.md](../../references/lecturer-feedback.md)).
+- Blue **Guidance** boxes say what a section must contain: the course template's prompt, the rubric question and points, what the repo already has, and what the lecturer's feedback means for it ([references/lecturer-feedback.md](https://github.com/mlops-2627q1-mds-upc/MLOPS_Recommenditos/blob/main/references/lecturer-feedback.md)).
   They disappear in submission builds, so there is no need to delete them.
 - `\tbd{...}` marks a placeholder.
   It renders in red in every build, and `make report-submit` fails while any is left in the submission (the PDFs stay).
