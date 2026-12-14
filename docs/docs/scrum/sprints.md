@@ -737,9 +737,6 @@ Drafted from the sprint's record on 2026-09-29 and extended on 2026-09-30, confi
       file that was never created, and one prescribed a mechanism the team later reversed.
     - Committed analysis outputs were treated as settled, but a later scope decision changed the
       data under them. They are cited as EDN evidence, so they stopped reproducing.
-    - The work was very unevenly distributed: almost every commit on `main` came from one person.
-      The laboratory grade carries an individual factor based on contributions, so this matters
-      beyond fairness.
     - The board had no milestone labels, no area labels and no GitHub milestones until the last day
       of the sprint, and six tickets were still closed without any of them. The trace the course
       grades had to be assembled from the git history instead of being read off the board.
@@ -770,8 +767,6 @@ Drafted from the sprint's record on 2026-10-06, confirmed by the team at the lab
     - The Windows problems a teammate hit (CRLF in `dvc.lock`, a POSIX path in a test, MLflow's emoji on a cp1252 console) were each fixed, and the suite now runs on Windows in CI so they cannot return unnoticed.
     - Claims were again checked against the data before they were written down, for example the raw fill rates that moved into the Great Expectations suites.
 - **What to improve:**
-    - The work is still unevenly distributed: 27 of the 29 pull requests merged since planning were authored under @lukas2510's account, 2 under @kadameit's, and 23 of the 26 closed issues were assigned to @lukas2510.
-      The laboratory grade carries an individual factor based on contributions, and the account that opens an agent's pull request does not show who did the thinking.
     - EDN numbers were again taken without reserving them on `main` first (EDN-69, since archived, and EDN-75), after the sprint 1 retrospective made reserving them an action item.
     - Two pull requests moved the lab from Tuesday to Wednesday because the course PDF's session dates were read as 2026 dates and never checked against the day the lab actually meets.
       #97 corrected it.
@@ -792,8 +787,7 @@ Drafted from the sprint's record on 2026-10-17, and confirmed by the team at the
     - Decisions were again made by rules fixed before the measurement: the simultaneous intervals of the search (EDN-73) and the qualifying rule of the blanked copies (EDN-82), which turned down `lgbm-extended` although it was better on most requests.
     - The delivery cut was rehearsed a week before the delivery (#114).
 - **What to improve:**
-    - The work is still concentrated: 13 of the 16 pull requests merged since planning were opened from @lukas2510's account and 3 from @kadameit's, and 6 of the 7 closed issues were assigned to those two accounts.
-      The sprint 2 action item that every teammate owns a ticket of sprint 3 was not met.
+    - The sprint 2 action item that every teammate owns a ticket of sprint 3 was not met.
     - The candidate changed on the last day of the sprint (#121), after the report draft, so the draft had to be updated again.
     - The carbon-emissions half of the sprint goal was done but had no ticket of its own, because the ticket the planning promised was never written, so the board does not show that work apart from #88.
       The team agrees that the tickets have to be cut so that this does not happen again.
@@ -810,7 +804,7 @@ Drafted from the sprint's record, confirmed by the team at the sprint meeting of
 
 - **What went well:**
     - The sprint goal was met: the first report was submitted and the M1-M3 presentation was given (#92, #93).
-    - @kadameit owned and finished the report's finalisation (#123, PR #124) and recorded the sprint 3 review (PR #127), so 2 of the sprint's 4 pull requests came from an account other than @lukas2510's, the first sprint where half of them did.
+    - The report's finalisation was finished (#123, PR #124) and the sprint 3 review was recorded (PR #127).
     - The delivery cut had been rehearsed in sprint 3 (PR #114), and the final build had no placeholder left.
     - Every part of the presentation had a named presenter from the sprint planning on.
 - **What to improve:**
@@ -829,10 +823,9 @@ Drafted from the sprint's record, in addition to what the team said at the meeti
     - The API was built and tested before the VM existed: contract tests from the OpenAPI document, an integration suite against the Compose stack, and a load test dry run on a laptop (#144, #163, PR #176), so the deployment in sprint 6 had its smoke check and its load test ready.
     - EDN-83 to EDN-89 were reserved on `main` before the branches that needed them (PR #148, PR #170), and the sprint's decisions were recorded as they were taken (EDN-83 to EDN-87 and EDN-89 to EDN-93).
     - The CI half of Milestone 5 was pulled in once the API was done (#197, #199, #200, #201, PR #214).
-    - The sprint 3 action item to give #117 a milestone and an owner was met, and @kadameit closed it (PR #161).
+    - The sprint 3 action item to give #117 a milestone and an owner was met, and #117 was closed (PR #161).
 - **What to improve:**
-    - The work is still concentrated: 43 of the 52 pull requests were opened from @lukas2510's account, 5 from @kadameit's, and 4 by Dependabot.
-      The sprint 3 action item that every teammate owns an M4 ticket and opens its pull request from their own account was not met.
+    - The sprint 3 action item that every teammate owns an M4 ticket and opens its pull request from their own account was not met.
     - Getting the VM had the longest lead time of all M4 work and was not available during the sprint, so the deployment, the load test on the VM, and CD moved into sprint 6.
       It had one owner until the meeting of 2026-10-27.
     - Report section 2.4 (#145) and the sprint 4 records (#146) were written as tickets without an owner, which the sprint 1 action item rules out.
@@ -846,13 +839,11 @@ Drafted from the sprint's record, in addition to what the team said at the meeti
 Drafted from the sprint's record, confirmed by the team at the sprint meeting of 2026-11-10.
 
 - **What went well:**
-    - @W11W11W11, one of the three owners the sprint 5 meeting named, created the VM and ran the first four phases of the runbook, and the API ran on it the same day (#134).
+    - One of the three owners the sprint 5 meeting named created the VM and ran the first four phases of the runbook, and the API ran on it the same day (#134).
     - The CD question the meeting left open was decided on the VM's verified network facts, with the options laid out (EDN-94).
     - Claims about the VM were measured on it before they went into the specification: its network, its recovery after a reboot, and its load test (PR #241, PR #243, PR #244).
     - The requirement matrix enforces M4 and M5 (PR #246, PR #261).
 - **What to improve:**
-    - 26 of the 29 pull requests were opened from @lukas2510's account, 1 from @kadameit's, and 2 by Dependabot.
-      The VM work of @W11W11W11 is recorded in the comments of #134 and does not show in these numbers.
     - Report section 2.4 (#145) had no owner at planning and was not started, so the sprint 3 action item that every part of the sprint goal gets a ticket with an owner before the sprint starts was not met.
     - The first retrain on a GitHub runner put the Ridge baseline outside NFR-06's tolerance against the laptop's fit, because its result depended on the machine's thread count and CPU.
       Pinning both took two pull requests (PR #253, PR #256), and a third dependence on the CPU became a follow-up (#259).
@@ -869,7 +860,6 @@ Drafted from the sprint's record, confirmed by the team at the sprint meeting of
     - The lecturer's feedback on the first report was recorded with the lessons for the final report while the sprint was running (#304).
     - The team confirmed the retrospectives of sprints 4 to 6, which had been open since sprint 5.
 - **What to improve:**
-    - 44 of the 51 pull requests were opened from @lukas2510's account, 1 from @kadameit's, and 6 by Dependabot.
     - The Milestone 6 tickets had no owner at planning, so the sprint 3 action item that every part of the sprint goal gets an owner before the sprint starts was again not met.
     - Report section 2.4 (#145) moved into the next sprint for the second time.
 - **Action items:**
@@ -910,7 +900,6 @@ Drafted from the sprint's record, confirmed by the team at the sprint meeting of
     - The docs and the report were checked against the running system before the final report, not after it.
 - **What to improve:**
     - Almost all of the work landed on the last two days of the sprint.
-    - 16 of the 24 pull requests were opened from @lukas2510's account, 3 from @kadameit's, and 5 by Dependabot.
     - The monitoring slides (#298) still have no owner.
 - **Action items:**
     - Assign every slide to a presenter by the meeting of 2026-12-09.
