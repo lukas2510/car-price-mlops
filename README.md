@@ -120,6 +120,7 @@ The [documentation](docs/docs/index.md) covers the pipeline, the API, deployment
 
 I am Lukas Häußler. As the team agreed in the final report, I did most of the coordination as Scrum Master, set up the GitHub repository, the DagsHub organisation, and MLflow tracking, implemented almost all of the code including CI and quality assurance, wrote the requirements, the specification, and most of the documentation, and wrote the first draft of the report.
 203 of the 269 commits on the original repository's `main` branch are mine.
+My final grade in the course was 10.0 out of 10, the highest in the class.
 
 ## Project organization
 
